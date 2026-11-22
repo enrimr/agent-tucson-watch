@@ -1,5 +1,19 @@
 # Changelog — Tucson PHEV Watch
 
+## 2026-11-21
+
+Pasada PARCIAL: la sesión se cortó antes de terminar el barrido y de escribir esta entrada. Los cambios que ya estaban en el estado se recuperaron y se commitean el 22-11. Quedaron sin revisar las webs que no llegaron a recorrerse, que se cubren en la pasada del 22-11.
+
+**4 anuncios nuevos (2 genuinos + 2 espejos):**
+- **VP**: wallapop 1326760412, particular, Zaragoza. **N Line Style 4x4 2024, 19.700 km, 35.500 €** (precio fijo). GENUINO.
+- **VQ**: milanuncios 623958228, DMG Vehículos (Rubí). **1.6T 252 CV PHEV 20 Aniversario 2025, 835 km, 38.750 €** contado IVA incluido, garantía 24 meses. GENUINO.
+- **VR**: coches.net 71685225, Motorpal (Palencia). Espejo de **OQ** (106.730 km, 23.500 €).
+- **VS**: coches.net 72021985, Flexicar Gavà. Relist/espejo de **AJ/NI** (101.381 km, 23.990 € contado).
+
+**2 rebajas:**
+- **NS** (coches.net): 31.990 → **31.490 €**.
+- **ST** (Leadercar Valencia, relist de RS/CM): 26.490 → **25.900 €** (dato de tarjeta).
+
 ## 2026-11-20
 
 Cuadragésima ejecución (1 día desde la anterior). La pasada empezó el 20-11 y terminó el 21-11 por una suspensión del equipo; va fechada el 20-11. Cobertura:
