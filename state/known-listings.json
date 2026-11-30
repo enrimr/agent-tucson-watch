@@ -765,14 +765,14 @@
     "site": "flexicar.es",
     "url": "https://www.flexicar.es/coches-ocasion/hyundai-tucson-16-tgdi-phev-195kw-maxx-auto-4x4-hibrido-enchufable-automatica-leganes_903000000273818/",
     "trim": "1.6 TGDI PHEV Maxx Auto 4x4",
-    "price_eur": 25290,
+    "price_eur": 24990,
     "km": 76281,
     "year": 2023,
     "traction": "4x4",
-    "location": "Leganés (Madrid) — km actualizados 69.999 → 76.281 el 2026-11-16; ficha verificada 2026-11-16: contado 25.290 € (el 22.290 € es oferta financiada)",
+    "location": "Leganés (Madrid) — km actualizados 69.999 → 76.281 el 2026-11-16; ficha verificada 2026-11-29: contado 24.990 € (el 22.290 € es oferta financiada)",
     "region": "peninsula",
     "first_seen": "2026-08-06",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
@@ -810,6 +810,10 @@
       {
         "date": "2026-11-16",
         "price_eur": 25290
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 24990
       }
     ]
   },
@@ -942,14 +946,14 @@
     "site": "flexicar.es",
     "url": "https://www.flexicar.es/coches-ocasion/hyundai-tucson-16t-185kw-252cv-phev-at-klass-hibrido-enchufable-automatica-martorell_903000000263470/",
     "trim": "1.6T 185kW (252CV) PHEV AT Klass (antes Tecno Sky, mismo anuncio retitulado)",
-    "price_eur": 28990,
+    "price_eur": 28690,
     "km": 26000,
     "year": 2024,
     "traction": "4x4",
-    "location": "Martorell (Barcelona) — ficha verificada 2026-11-17: contado 28.990 € (el 23.990 € es oferta financiada), 'Remate Final'",
+    "location": "Martorell (Barcelona) — ficha verificada 2026-11-29: contado 28.690 € (el 23.890 € es oferta financiada), 'Remate Final'",
     "region": "peninsula",
     "first_seen": "2026-08-06",
-    "last_seen": "2026-11-17",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
@@ -975,6 +979,10 @@
       {
         "date": "2026-11-17",
         "price_eur": 28990
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 28690
       }
     ]
   },
@@ -1036,14 +1044,14 @@
     "site": "flexicar.es",
     "url": "https://www.flexicar.es/coches-ocasion/hyundai-tucson-16-tgdi-phev-195kw-maxx-auto-4x4-hibrido-enchufable-automatica-sitges_903000000243725/",
     "trim": "1.6 TGDI PHEV Maxx Auto 4x4",
-    "price_eur": 21990,
+    "price_eur": 21490,
     "km": 84000,
     "year": 2021,
     "traction": "4x4",
-    "location": "Sitges (Barcelona) — ficha verificada 2026-11-11: contado 21.990 € (el 19.990 € de la tarjeta es oferta financiada)",
+    "location": "Sitges (Barcelona) — ficha verificada 2026-11-29: contado 21.490 € (el 19.490 € de la tarjeta es oferta financiada); espejo NX en coches.net",
     "region": "peninsula",
     "first_seen": "2026-08-06",
-    "last_seen": "2026-11-11",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
@@ -1073,6 +1081,10 @@
       {
         "date": "2026-11-11",
         "price_eur": 21990
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 21490
       }
     ]
   },
@@ -3318,14 +3330,14 @@
     "site": "flexicar.es",
     "url": "https://www.flexicar.es/coches-ocasion/hyundai-tucson-16-tgdi-phev-195kw-tecno-sky-auto-4x4-hibrido-enchufable-automatica-palma-de-mallorca-1_903000000277973/",
     "trim": "1.6 TGDI PHEV Tecno Sky Auto 4x4",
-    "price_eur": 23990,
+    "price_eur": 23490,
     "km": 89786,
     "year": 2022,
     "traction": "4x4",
-    "location": "Palma de Mallorca — ficha verificada 2026-11-10: contado 23.990 € (la tarjeta muestra 22.490/21.990 € financiado); IVA deducible",
+    "location": "Palma de Mallorca — ficha verificada 2026-11-29: contado 23.490 € (la tarjeta muestra 22.490/21.490 €, financiado); IVA deducible",
     "region": "peninsula",
     "first_seen": "2026-08-20",
-    "last_seen": "2026-11-10",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
@@ -3371,6 +3383,10 @@
       {
         "date": "2026-11-10",
         "price_eur": 23990
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 23490
       }
     ]
   },
@@ -5455,14 +5471,14 @@
     "site": "flexicar.es",
     "url": "https://www.flexicar.es/coches-ocasion/hyundai-tucson-16-tgdi-phev-195kw-style-auto-4x4-hibrido-enchufable-automatica-majadahonda_903000000278646/",
     "trim": "1.6 TGDI PHEV Style Auto 4x4",
-    "price_eur": 23890,
+    "price_eur": 23490,
     "km": 90000,
     "year": 2022,
     "traction": "4x4",
-    "location": "Majadahonda (Madrid) — ficha verificada 2026-11-16: contado 23.890 € (financiado 20.890 €)",
+    "location": "Majadahonda (Madrid) — ficha verificada 2026-11-29: contado 23.490 € (financiado 20.490 €)",
     "region": "peninsula",
     "first_seen": "2026-09-02",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
@@ -5480,6 +5496,10 @@
       {
         "date": "2026-11-16",
         "price_eur": 23890
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 23490
       }
     ]
   },
@@ -5567,14 +5587,14 @@
     "site": "flexicar.es",
     "url": "https://www.flexicar.es/coches-ocasion/hyundai-tucson-16t-185kw-252cv-phev-4x4-at-tecno-sky-hibrido-enchufable-automatica-sevilla-2_903000000285916/",
     "trim": "1.6T 185kW (252CV) PHEV 4x4 AT Tecno Sky",
-    "price_eur": 31490,
+    "price_eur": 30990,
     "km": 10722,
     "year": 2024,
     "traction": "4x4",
-    "location": "Sevilla - Los Arcos — reservado 2026-10-02, disponible de nuevo desde 2026-10-07",
+    "location": "Sevilla - Los Arcos — reservado 2026-10-02, disponible de nuevo desde 2026-10-07; ficha verificada 2026-11-29: contado 30.990 € (oferta financiada 27.970 €)",
     "region": "peninsula",
     "first_seen": "2026-09-08",
-    "last_seen": "2026-10-26",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
@@ -5592,6 +5612,10 @@
       {
         "date": "2026-10-26",
         "price_eur": 31490
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 30990
       }
     ]
   },
@@ -5929,14 +5953,14 @@
     "site": "clicars.com",
     "url": "https://www.clicars.com/coches-segunda-mano-ocasion/comprar-hyundai-tucson-tucson-1-6-t-phev-4x4-tecno-sky-at-160-suv-y-4x4-automatico-2024-142626",
     "trim": "1.6 T PHEV 4x4 Tecno Sky AT",
-    "price_eur": 28990,
+    "price_eur": 28590,
     "km": 30742,
     "year": 2024,
     "traction": "4x4",
-    "location": "Red Clicars (Madrid/Alicante/Córdoba/Málaga/Murcia/Valencia/Zaragoza) — ficha reverificada 2026-11-17: contado 28.990 € (PVP 37.490 − 7.500 Black Days − 1.000 'bajada de precio' del 17/11; financiado 26.390 €; +490 € transferencia; Black Days hasta 23/11); espejo en coches.net 71660826 (MV) a 28.990 €",
+    "location": "Red Clicars (Madrid/Alicante/Córdoba/Málaga/Murcia/Valencia/Zaragoza) — 2026-11-29: RESERVADO, contado 28.590 € (PVP 37.490 − 8.900 dto.; financiado 25.990 €). Ficha reverificada 2026-11-17: contado 28.990 € (PVP 37.490 − 7.500 Black Days − 1.000 'bajada de precio' del 17/11; financiado 26.390 €; +490 € transferencia; Black Days hasta 23/11); espejo en coches.net 71660826 (MV) a 28.990 €",
     "region": "peninsula",
     "first_seen": "2026-09-13",
-    "last_seen": "2026-11-17",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
@@ -5990,6 +6014,10 @@
       {
         "date": "2026-11-17",
         "price_eur": 28990
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 28590
       }
     ]
   },
@@ -9299,19 +9327,23 @@
     "site": "coches.net",
     "url": "https://www.coches.net/hyundai-tucson-16-tgdi-169kw-hev-style-teal-auto-4x4-5p-electrico-hibrido-2021-en-barcelona-71059671-covo.aspx",
     "trim": "1.6 TGDI PHEV Maxx Auto 4x4",
-    "price_eur": 23490,
+    "price_eur": 21490,
     "km": 84000,
     "year": 2021,
     "traction": "4x4",
-    "location": "Barcelona — Flexicar Sitges (espejo de AK en coches.net; el slug de la URL dice HEV Style pero la ficha confirma PHEV 265 CV, blanco, garantía 12 meses)",
+    "location": "Barcelona — Flexicar Sitges (espejo de AK en coches.net; el slug de la URL dice HEV Style pero la ficha confirma PHEV 265 CV, blanco, garantía 12 meses); 2026-11-29 tarjeta 21.490 € sincronizada con AK",
     "region": "peninsula",
     "first_seen": "2026-10-12",
-    "last_seen": "2026-10-12",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
         "date": "2026-10-12",
         "price_eur": 23490
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 21490
       }
     ]
   },
@@ -10002,14 +10034,14 @@
     "site": "autohero.com",
     "url": "https://www.autohero.com/es/hyundai-tucson/id/16bf136b-5356-445f-86d1-5bdd64e3ea6c/",
     "trim": "1.6 T-GDI Plug-in Hybrid Style 4WD",
-    "price_eur": 26599,
+    "price_eur": 25899,
     "km": 79985,
     "year": 2022,
     "traction": "4x4",
-    "location": "no especificado (venta online Autohero) — único propietario, ITV hasta 19/10/2028; ficha verificada 2026-11-09; rebajado a 26.799 € en el listado el 2026-11-16; 26.599 € el 2026-11-19 (listado, contado)",
+    "location": "no especificado (venta online Autohero) — único propietario, ITV hasta 19/10/2028; ficha verificada 2026-11-09; rebajado a 26.799 € en el listado el 2026-11-16; 26.599 € el 2026-11-19; 25.899 € el 2026-11-29 (listado completo, contado)",
     "region": "peninsula",
     "first_seen": "2026-10-18",
-    "last_seen": "2026-11-19",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
@@ -10035,6 +10067,10 @@
       {
         "date": "2026-11-19",
         "price_eur": 26599
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 25899
       }
     ]
   },
@@ -10278,14 +10314,14 @@
     "site": "autohero.com",
     "url": "https://www.autohero.com/es/hyundai-tucson/id/ad7b1ca9-2559-440b-bd1b-100ccfec33bc/",
     "trim": "1.6 T-GDI Plug-in Hybrid Maxx 4WD",
-    "price_eur": 27399,
+    "price_eur": 27199,
     "km": 44173,
     "year": 2024,
     "traction": "4x4",
-    "location": "no especificado (Autohero, entrega a domicilio); espejo QF en coches.net (Sevilla) y nuevos espejos SV/SW (Madrid/Barcelona) desde 2026-11-09; rebajado a 27.399 € en el listado el 2026-11-16 (financiado 24.908 €)",
+    "location": "no especificado (Autohero, entrega a domicilio); espejo QF en coches.net (Sevilla) y nuevos espejos SV/SW (Madrid/Barcelona) desde 2026-11-09; rebajado a 27.399 € en el listado el 2026-11-16 (financiado 24.908 €); 27.199 € el 2026-11-29 (listado completo)",
     "region": "peninsula",
     "first_seen": "2026-10-24",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
@@ -10303,6 +10339,10 @@
       {
         "date": "2026-11-16",
         "price_eur": 27399
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 27199
       }
     ]
   },
@@ -10332,14 +10372,14 @@
     "site": "flexicar.es",
     "url": "https://www.flexicar.es/coches-ocasion/hyundai-tucson-16-tgdi-phev-195kw-style-auto-4x4-hibrido-enchufable-automatica-valencia-quart-de-poblet_903000000242778/",
     "trim": "1.6 TGDI PHEV 195kW Style Auto 4x4",
-    "price_eur": 21690,
+    "price_eur": 20990,
     "km": 79356,
     "year": 2021,
     "traction": "4x4",
-    "location": "Quart de Poblet (Valencia) — gris, IVA no deducible, revisión 250 puntos; ficha verificada 2026-11-03; rebajado a 21.690 € contado el 2026-11-16 (confirmado en espejo milanuncios 605645196, no añadido; financiado 17.990 €)",
+    "location": "Quart de Poblet (Valencia) — gris, IVA no deducible, revisión 250 puntos; ficha verificada 2026-11-03; rebajado a 21.690 € contado el 2026-11-16 (confirmado en espejo milanuncios 605645196, no añadido; financiado 17.990 €); 2026-11-29 ficha: RESERVADO, contado 20.990 €",
     "region": "peninsula",
     "first_seen": "2026-10-24",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
@@ -10353,6 +10393,10 @@
       {
         "date": "2026-11-16",
         "price_eur": 21690
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 20990
       }
     ]
   },
@@ -10717,14 +10761,14 @@
     "site": "autohero.com",
     "url": "https://www.autohero.com/es/hyundai-tucson/id/0ec95d8a-ab40-409e-8917-da453d6da88c/",
     "trim": "1.6 T-GDI Plug-in Hybrid Tecno Sky 4WD",
-    "price_eur": 25199,
+    "price_eur": 24699,
     "km": 77508,
     "year": 2022,
     "traction": "4x4",
-    "location": "no especificado (venta online Autohero); único propietario, 265 CV, ITV hasta 10/2028, financiado 24.090 €; ficha verificada; disponible (sin 'Próximamente') desde 2026-10-30, km en listado 77.511; cross-posts Autohero en milanuncios (621958561 Sant Boi, 621958036 Sevilla) detectados 2026-11-03, no añadidos",
+    "location": "no especificado (venta online Autohero); único propietario, 265 CV, ITV hasta 10/2028, financiado 24.090 €; ficha verificada; disponible (sin 'Próximamente') desde 2026-10-30, km en listado 77.511; cross-posts Autohero en milanuncios (621958561 Sant Boi, 621958036 Sevilla) detectados 2026-11-03, no añadidos; 24.699 € el 2026-11-29 (listado completo)",
     "region": "peninsula",
     "first_seen": "2026-10-29",
-    "last_seen": "2026-11-18",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
@@ -10742,6 +10786,10 @@
       {
         "date": "2026-11-18",
         "price_eur": 25199
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 24699
       }
     ]
   },
@@ -10750,14 +10798,14 @@
     "site": "autohero.com",
     "url": "https://www.autohero.com/es/hyundai-tucson/id/167c3872-beb4-434e-9548-63256284d4bf/",
     "trim": "1.6 T-GDI Plug-in Hybrid Maxx 4WD",
-    "price_eur": 24099,
+    "price_eur": 23699,
     "km": 91870,
     "year": 2022,
     "traction": "4x4",
-    "location": "no especificado (venta online Autohero); 265 CV, único propietario, matriculado 25/07/2022, ITV hasta 25/07/2028; rebajado a 24.099 € en el listado el 2026-11-16 (financiado 21.908 €)",
+    "location": "no especificado (venta online Autohero); 265 CV, único propietario, matriculado 25/07/2022, ITV hasta 25/07/2028; rebajado a 24.099 € en el listado el 2026-11-16 (financiado 21.908 €); 23.699 € el 2026-11-29 (listado completo)",
     "region": "peninsula",
     "first_seen": "2026-10-29",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
@@ -10775,6 +10823,10 @@
       {
         "date": "2026-11-16",
         "price_eur": 24099
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 23699
       }
     ]
   },
@@ -11844,19 +11896,23 @@
     "site": "coches.net",
     "url": "https://www.coches.net/hyundai-tucson-16-tgdi-phev-195kw-maxx-auto-4x4-5p-electrico-hibrido-2022-en-barcelona-71892403-covo.aspx",
     "trim": "1.6 TGDI PHEV 195kW Maxx Auto 4x4",
-    "price_eur": 23790,
+    "price_eur": 22880,
     "km": 80168,
     "year": 2022,
     "traction": "4x4",
-    "location": "Barcelona — relist de HO/OV (mismos 80.168 km; OV estaba a 23.990 €, aquí 23.790 €); fichas de HO/OV no verificables hoy (anti-bot); datos de tarjeta",
+    "location": "Barcelona — relist de HO/OV (mismos 80.168 km; OV estaba a 23.990 €, aquí 23.790 €); fichas de HO/OV no verificables hoy (anti-bot); datos de tarjeta; rebajado a 22.880 € (tarjeta) el 2026-11-29",
     "region": "peninsula",
     "first_seen": "2026-11-03",
-    "last_seen": "2026-11-03",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
         "date": "2026-11-03",
         "price_eur": 23790
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 22880
       }
     ]
   },
@@ -11865,14 +11921,14 @@
     "site": "flexicar.es",
     "url": "https://www.flexicar.es/coches-ocasion/hyundai-tucson-16-tgdi-phev-195kw-maxx-safe-auto-4x4-hibrido-enchufable-automatica-tolosa_903000000288923/",
     "trim": "1.6 TGDI PHEV 195kW Maxx Safe Auto 4X4",
-    "price_eur": 21880,
+    "price_eur": 21870,
     "km": 124673,
     "year": 2022,
     "traction": "4x4",
-    "location": "Tolosa/Anoeta (Gipuzkoa) — Flexicar Tolosa; 265 CV, etiqueta CERO, negro, dueños no especificado, garantía Flexicar Premium opcional; ficha verificada 2026-11-16: contado 21.890 € (financiado 18.890 €); ficha 2026-11-20: contado 21.880 € (oferta 18.880 €)",
+    "location": "Tolosa/Anoeta (Gipuzkoa) — Flexicar Tolosa; 265 CV, etiqueta CERO, negro, dueños no especificado, garantía Flexicar Premium opcional; ficha verificada 2026-11-16: contado 21.890 € (financiado 18.890 €); ficha 2026-11-20: contado 21.880 € (oferta 18.880 €); tarjeta 2026-11-29: 21.870 € (oferta 18.870 €)",
     "region": "peninsula",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-11-20",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
@@ -11886,6 +11942,10 @@
       {
         "date": "2026-11-20",
         "price_eur": 21880
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 21870
       }
     ]
   },
@@ -12267,14 +12327,14 @@
     "site": "flexicar.es",
     "url": "https://www.flexicar.es/coches-ocasion/hyundai-tucson-16-tgdi-phev-195kw-maxx-safe-auto-4x4-hibrido-enchufable-automatica-esplugues-2_903000000298290/",
     "trim": "1.6 TGDI PHEV 195kW Maxx Safe Auto 4X4",
-    "price_eur": 24390,
+    "price_eur": 23990,
     "km": 68276,
     "year": 2021,
     "traction": "4x4",
-    "location": "Esplugues de Llobregat (Barcelona) — Flexicar Av. Cornellá; ficha verificada: contado 24.490 € (financiado 21.990 €), color blanco, 265 CV; alta genuina; rebajado a 24.390 € el 2026-11-16 (confirmado en espejo milanuncios 624848881, no añadido)",
+    "location": "Esplugues de Llobregat (Barcelona) — Flexicar Av. Cornellá; ficha verificada: contado 24.490 € (financiado 21.990 €), color blanco, 265 CV; alta genuina; rebajado a 24.390 € el 2026-11-16 (confirmado en espejo milanuncios 624848881, no añadido); ficha 2026-11-29: contado 23.990 € (oferta 20.990 €)",
     "region": "peninsula",
     "first_seen": "2026-11-10",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
@@ -12284,6 +12344,10 @@
       {
         "date": "2026-11-16",
         "price_eur": 24390
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 23990
       }
     ]
   },
@@ -12779,19 +12843,23 @@
     "site": "flexicar.es",
     "url": "https://www.flexicar.es/coches-ocasion/hyundai-tucson-16t-185kw-252cv-phev-at-klass-hibrido-enchufable-automatica-villalba-2_903000000298545/",
     "trim": "1.6T 185kW (252CV) PHEV AT Klass",
-    "price_eur": 28490,
+    "price_eur": 28290,
     "km": 45838,
     "year": 2024,
     "traction": "4x2",
-    "location": "Collado Villalba (Madrid) — Flexicar Villalba (Av. Juan Carlos I, 40); blanco, 252 CV, etiqueta CERO, certificación de kilometraje, IVA no deducible; financiado 25.490 € (la tarjeta del listado muestra 25.990/25.490, el contado real es 28.490); dueños no especificado; ficha verificada; alta genuina",
+    "location": "Collado Villalba (Madrid) — Flexicar Villalba (Av. Juan Carlos I, 40); blanco, 252 CV, etiqueta CERO, certificación de kilometraje, IVA no deducible; financiado 25.490 € (la tarjeta del listado muestra 25.990/25.490, el contado real es 28.490); dueños no especificado; ficha verificada; alta genuina; ficha 2026-11-29: contado 28.290 € (oferta 24.990 €; la tarjeta sigue mostrando 25.990)",
     "region": "peninsula",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
         "date": "2026-11-16",
         "price_eur": 28490
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 28290
       }
     ]
   },
@@ -13094,19 +13162,23 @@
     "site": "coches.net",
     "url": "https://www.coches.net/hyundai-tucson-16-tgdi-phev-195kw-style-auto-4x4-5p-electrico-hibrido-2022-en-madrid-71898444-covo.aspx",
     "trim": "1.6 TGDI PHEV Style Auto 4x4",
-    "price_eur": 29990,
+    "price_eur": 28490,
     "km": 86468,
     "year": 2022,
     "traction": "4x4",
-    "location": "Madrid — Almoauto Motor Hyundai (profesional, val. 4,4); relist/espejo de DM (mismos 29.990 € y 86.468 km); garantía 5 años, financiado 28.990 €, blanco, publicado 03/11; ficha verificada",
+    "location": "Madrid — Almoauto Motor Hyundai (profesional, val. 4,4); relist/espejo de DM (mismos 29.990 € y 86.468 km); garantía 5 años, financiado 28.990 €, blanco, publicado 03/11; ficha verificada; 2026-11-29 tarjeta 'contado' 28.490 €",
     "region": "peninsula",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-17",
+    "last_seen": "2026-11-29",
     "status": "active",
     "price_history": [
       {
         "date": "2026-11-17",
         "price_eur": 29990
+      },
+      {
+        "date": "2026-11-29",
+        "price_eur": 28490
       }
     ]
   },
@@ -13783,6 +13855,279 @@
       {
         "date": "2026-11-21",
         "price_eur": 23990
+      }
+    ]
+  },
+  {
+    "id": "VT",
+    "site": "ocasionplus.com",
+    "url": "https://www.ocasionplus.com/coches-segunda-mano/hyundai-tucson-16-tgdi-phev-maxx-4x4-auto-con-44357km-2022-ctggpqa4",
+    "trim": "1.6 TGDI PHEV Maxx 4X4 Auto (265 CV)",
+    "price_eur": 23750,
+    "km": 44357,
+    "year": 2022,
+    "traction": "4x4",
+    "location": "Girona (OcasionPlus Girona, Ctra. N-II km 710) — único propietario, última revisión 15/05/2026 a 44.250 km, garantía oficial no disponible (Premium opcional 600 €/año), ITV hasta 12/2026; contado 23.750 € ('en oferta'; cifra 21.591 € sin etiqueta, probablemente financiado); +350 € transferencia; ficha verificada; alta genuina",
+    "region": "peninsula",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-11-29",
+        "price_eur": 23750
+      }
+    ]
+  },
+  {
+    "id": "VU",
+    "site": "ocasionplus.com",
+    "url": "https://www.ocasionplus.com/coches-segunda-mano/hyundai-tucson-16-tgdi-phev-tecno-sky-4x4-auto-con-114621km-2021-cljttqac",
+    "trim": "1.6 TGDI PHEV Tecno Sky 4x4 Auto (265 CV)",
+    "price_eur": 19800,
+    "km": 114621,
+    "year": 2021,
+    "traction": "4x4",
+    "location": "Alcorcón (Madrid) — OcasionPlus Alcorcón (C. Petróleo 32); más de un propietario (número no especificado), revisiones no especificado, garantía oficial no disponible, ITV hasta 09/2027; contado 19.800 € (cifra 18.000 € sin etiqueta, probablemente financiado); ficha verificada; alta genuina (CP/OY/UH Carhay 114.800 km a 22.490 € es otro vendedor)",
+    "region": "peninsula",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-11-29",
+        "price_eur": 19800
+      }
+    ]
+  },
+  {
+    "id": "VV",
+    "site": "coches.net",
+    "url": "https://www.coches.net/hyundai-tucson-16t-252cv-phev-at-20-aniversario-sky-5p-electrico-hibrido-2025-en-las_palmas-72045194-covo.aspx",
+    "trim": "1.6T 252CV PHEV AT 20 Aniversario Sky",
+    "price_eur": 32000,
+    "km": 8000,
+    "year": 2025,
+    "traction": "no especificado",
+    "location": "Las Palmas — particular (Antonio); verde, 'la revisión tiene una semana'; garantía y dueños no especificado; publicado 22/11; ficha verificada; alta genuina",
+    "region": "canarias",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-11-29",
+        "price_eur": 32000
+      }
+    ]
+  },
+  {
+    "id": "VW",
+    "site": "coches.net",
+    "url": "https://www.coches.net/hyundai-tucson-16t-185kw-252cv-phev-at-klass-5p-electrico-hibrido-2025-en-baleares-72062459-covo.aspx",
+    "trim": "1.6T 185kW (252CV) PHEV AT Klass",
+    "price_eur": 34800,
+    "km": 1,
+    "year": 2025,
+    "traction": "4x2 (delantera)",
+    "location": "Palma de Mallorca (Baleares) — Mowee Cars (profesional); matriculado 12/2025, azul, IVA deducible, garantía 12 meses ampliable a 4 años, financiado 33.550 €, Hartmann Check; VIN distinto al de UL; ficha verificada; alta genuina. Probable cross-post en milanuncios 627021829 (Mowee, 34.800 €, 19 km) no añadido",
+    "region": "peninsula",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-11-29",
+        "price_eur": 34800
+      }
+    ]
+  },
+  {
+    "id": "VX",
+    "site": "coches.net",
+    "url": "https://www.coches.net/hyundai-tucson-16t-185kw-252cv-phev-at-tecno-sky-5p-electrico-hibrido-2025-en-baleares-72062323-covo.aspx",
+    "trim": "1.6T 185kW (252CV) PHEV AT Tecno Sky",
+    "price_eur": 39000,
+    "km": 2954,
+    "year": 2025,
+    "traction": "4x2 (delantera)",
+    "location": "Palma de Mallorca (Baleares) — Mowee Cars (profesional); matriculado 12/2025, gris, IVA deducible, garantía 12 meses ampliable a 4 años, financiado 37.750 €; ficha verificada; alta genuina",
+    "region": "peninsula",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-11-29",
+        "price_eur": 39000
+      }
+    ]
+  },
+  {
+    "id": "VY",
+    "site": "coches.net",
+    "url": "https://www.coches.net/hyundai-tucson-16t-185kw-252cv-phev-at-klass-5p-electrico-hibrido-2025-en-baleares-72059601-covo.aspx",
+    "trim": "1.6T 185kW (252CV) PHEV AT Klass",
+    "price_eur": 29450,
+    "km": 34753,
+    "year": 2025,
+    "traction": "4x2 (delantera)",
+    "location": "Baleares — ClickAutos Palma (profesional, val. 3,6); blanco, garantía 1 año, IVA incluido, financiado 26.450 €; dueños no especificado; publicado 24/11; ficha verificada; alta genuina",
+    "region": "peninsula",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-11-29",
+        "price_eur": 29450
+      }
+    ]
+  },
+  {
+    "id": "VZ",
+    "site": "coches.net",
+    "url": "https://www.coches.net/hyundai-tucson-16t-212kw-288cv-phev-4x4-at-nline-sky-5p-electrico-hibrido-2026-en-tarragona-71784215-covo.aspx",
+    "trim": "1.6T 212kW (288CV) PHEV 4x4 AT N Line Sky",
+    "price_eur": 40990,
+    "km": 53200,
+    "year": 2026,
+    "traction": "4x4",
+    "location": "Tarragona — AUTOKOLECCIO (profesional, val. 3,9); garantía 3 años, IVA incluido, financiado 38.990 €; dueños no especificado; publicado 19/10, modificado 24/11 (año 2026 con 53.200 km según el anuncio); ficha verificada; alta genuina",
+    "region": "peninsula",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-11-29",
+        "price_eur": 40990
+      }
+    ]
+  },
+  {
+    "id": "WA",
+    "site": "wallapop.com",
+    "url": "https://es.wallapop.com/item/hyundai-tucson-hyundai-tucson-1-6-tgdi-phev-195kw-maxx-auto-4x4-1328466852",
+    "trim": "1.6 TGDI PHEV 195kW Maxx Auto 4x4",
+    "price_eur": 21950,
+    "km": 97250,
+    "year": 2022,
+    "traction": "4x4",
+    "location": "Zaragoza (barrio Residencia Nuestra Señora del Pilar) — eticars (profesional, tienda verificada); 265 CV, garantía 12 meses ampliable, km en descripción 96.957; dueños no especificado; ficha verificada; alta genuina (IY/MH Madrid 96.904 km a 21.490 € es otra ubicación/vendedor)",
+    "region": "peninsula",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-11-29",
+        "price_eur": 21950
+      }
+    ]
+  },
+  {
+    "id": "WB",
+    "site": "coches.net",
+    "url": "https://www.coches.net/hyundai-tucson-16-tgdi-phev-195kw-maxx-auto-4x4-5p-electrico-hibrido-2022-en-barcelona-72030623-covo.aspx",
+    "trim": "1.6 TGDI PHEV 195kW Maxx Auto 4x4",
+    "price_eur": 22950,
+    "km": 73000,
+    "year": 2022,
+    "traction": "4x4",
+    "location": "Barcelona — relist de LG (Anoia Motor, Igualada; mismos 73.000 km y 22.950 €); datos de tarjeta; espejo",
+    "region": "peninsula",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-11-29",
+        "price_eur": 22950
+      }
+    ]
+  },
+  {
+    "id": "WC",
+    "site": "coches.net",
+    "url": "https://www.coches.net/hyundai-tucson-16-tgdi-phev-195kw-maxx-auto-4x4-5p-electrico-hibrido-2022-en-madrid-72035530-covo.aspx",
+    "trim": "1.6 TGDI PHEV 195kW Maxx Auto 4x4",
+    "price_eur": 20550,
+    "km": 103000,
+    "year": 2022,
+    "traction": "4x4",
+    "location": "Madrid — nuevo relist de la familia IO/NV/TF (Auto Back, mismos 103.000 km y 20.550 €); datos de tarjeta; espejo",
+    "region": "peninsula",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-11-29",
+        "price_eur": 20550
+      }
+    ]
+  },
+  {
+    "id": "WD",
+    "site": "coches.net",
+    "url": "https://www.coches.net/hyundai-tucson-16t-185kw-252cv-phev-at-maxx-5p-electrico-hibrido-2025-en-vizcaya-72003488-covo.aspx",
+    "trim": "1.6T 185kW (252CV) PHEV AT Maxx",
+    "price_eur": 33663,
+    "km": 1500,
+    "year": 2025,
+    "traction": "4x2 (probable)",
+    "location": "Bizkaia — probable relist de TN (Autos Ortasa Galdakao, 1.500 km, 32.400 €; su cross-post milanuncios 625971269 pedía 33.900 €); datos de tarjeta; espejo",
+    "region": "peninsula",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-11-29",
+        "price_eur": 33663
+      }
+    ]
+  },
+  {
+    "id": "WE",
+    "site": "coches.net",
+    "url": "https://www.coches.net/hyundai-tucson-16-tgdi-phev-195kw-tecno-sky-auto-4x4-5p-electrico-hibrido-2023-en-madrid-71870357-covo.aspx",
+    "trim": "1.6 TGDI PHEV 195kW Tecno Sky Auto 4x4",
+    "price_eur": 28690,
+    "km": 51736,
+    "year": 2023,
+    "traction": "4x4",
+    "location": "Madrid — espejo en coches.net de UA (YappanCars, milanuncios; mismos 51.736 km y 28.690 €); datos de tarjeta; espejo",
+    "region": "peninsula",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-11-29",
+        "price_eur": 28690
+      }
+    ]
+  },
+  {
+    "id": "WF",
+    "site": "coches.net",
+    "url": "https://www.coches.net/hyundai-tucson-16-tgdi-phev-195kw-style-auto-4x4-5p-electrico-hibrido-2021-en-madrid-72066442-covo.aspx",
+    "trim": "1.6 TGDI PHEV 195kW Style Auto 4x4",
+    "price_eur": 25900,
+    "km": 76300,
+    "year": 2021,
+    "traction": "4x4",
+    "location": "Madrid — nuevo relist de AO/RQ (Auto Sport Moraleja, mismos 76.300 km y 25.900 €); datos de tarjeta; espejo",
+    "region": "peninsula",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-11-29",
+        "price_eur": 25900
       }
     ]
   }

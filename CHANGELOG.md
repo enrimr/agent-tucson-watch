@@ -1,5 +1,52 @@
 # Changelog — Tucson PHEV Watch
 
+## 2026-11-29
+
+Primera pasada tras 8 días sin ejecuciones (22–28/11 sin barrido). La pasada empezó el 29/11 y terminó el 30/11; lleva la fecha de inicio. El `last_seen` solo se ha actualizado en los anuncios con cambio de precio y en las altas nuevas. El resto de anuncios vistos hoy conservan su `last_seen` antiguo, porque re-sellarlos uno a uno con Edit no es viable.
+
+**13 anuncios nuevos (8 genuinos + 5 relists/espejos):**
+- **VT**: OcasionPlus Girona. **Maxx 4x4 2022, 44.357 km, 23.750 €** contado, único propietario. GENUINO.
+- **VU**: OcasionPlus Alcorcón. **Tecno Sky 4x4 2021, 114.621 km, 19.800 €** contado. GENUINO.
+- **VV**: coches.net 72045194, particular de Las Palmas. **20 Aniversario Sky 2025, 8.000 km, 32.000 €**. GENUINO (Canarias).
+- **VW**: coches.net 72062459, Mowee Cars Palma. **Klass 2025, 1 km, 34.800 €**. GENUINO: VIN distinto al de UL. Su probable cross-post en milanuncios (627021829) no se añade.
+- **VX**: coches.net 72062323, Mowee Cars Palma. **Tecno Sky 2025, 2.954 km, 39.000 €**. GENUINO.
+- **VY**: coches.net 72059601, ClickAutos Palma. **Klass 2025, 34.753 km, 29.450 €**. GENUINO.
+- **VZ**: coches.net 71784215, Autokoleccio Tarragona. **N Line Sky 288 CV 4x4 2026, 53.200 km, 40.990 €**. GENUINO.
+- **WA**: wallapop 1328466852, eticars Zaragoza. **Maxx 4x4 2022, 97.250 km, 21.950 €**. GENUINO.
+- Relists/espejos en coches.net: **WB** 72030623 (= LG, 73.000 km), **WC** 72035530 (= IO/NV/TF, 103.000 km), **WD** 72003488 (≈ TN Ortasa, 1.500 km, 33.663 €), **WE** 71870357 (= UA YappanCars, 51.736 km), **WF** 72066442 (= AO/RQ, 76.300 km).
+
+**Cambios de precio (19):**
+- Autohero: QI 24.099 → **23.699**, PC 26.599 → **25.899**, PO 27.399 → **27.199**, QH 25.199 → **24.699**.
+- Flexicar (contado verificado en ficha): AD 25.290 → **24.990**, AI 28.990 → **28.690**, AK 21.990 → **21.490**, EE 23.990 → **23.490**, HT 23.890 → **23.490**, HX 31.490 → **30.990**, PQ 21.690 → **20.990** (reservado), SZ 24.390 → **23.990**, TX 28.490 → **28.290**. SH 21.880 → **21.870** (precio de tarjeta).
+- Clicars: IL 28.990 → **28.590** contado (reservado).
+- coches.net (precio de tarjeta): NX 23.490 → **21.490** (sincronizado con AK), SG 23.790 → **22.880**, UM 29.990 → **28.490**.
+
+**Desapariciones:** ninguna confirmada. MD (autohero, vendido) reaparece en el listado como "Venta en proceso" y sigue en probably_removed. PB (autohero) también aparece como "Venta en proceso" y se deja activo.
+
+**Cross-posts detectados, no añadidos:**
+- coches.net 72039974 = VP (particular de Zaragoza).
+- wallapop 1328941258 = TA (Almería).
+- wallapop 1328488766 = relist de FV, de Gestión Directa, a 22.590 €.
+- wallapop 1324801236 y 1324801237 = TY (Silla).
+- wallapop 1313087350 = OU (Carpoint).
+- wallapop 1325665247 = IB.
+- wallapop 1323072381 = relist de PF. PF sigue vivo.
+- wallapop 1318058779 y 1310791282, ya descartados en pasadas anteriores.
+- milanuncios 627021829 ≈ VW (Mowee).
+- milanuncios 621794139 = familia JE/JR/RE.
+- milanuncios 579533789 = DS.
+- milanuncios 619473841 = QN.
+- milanuncios 625176030 = OL.
+
+**Incidencias / cobertura:**
+- coches.net: se leyeron las páginas 1–5 de 7 (198 resultados declarados) sin anti-bot. Las páginas 6–7 no se revisaron.
+- Flexicar declara 27 anuncios y el listado solo muestra 12. Contando los conocidos vivos sin tarjeta salen 23, así que podría haber hasta 4 altas no enumerables (contador inflado crónico).
+- OcasionPlus muestra 3 PHEV en el listado. K, LA y LB siguen vivos sin cambios.
+- Carplus: 7 Tucson, ninguno PHEV. Clicars: solo IL.
+- Milanuncios: solo 3 páginas leídas (~9 tarjetas de 194 declaradas).
+- Wallapop: leído ~92 % de la categoría.
+- El `git pull` inicial y el push del commit del 21-11 fallaron por SSH ("Permission denied (publickey)").
+
 ## 2026-11-21
 
 Pasada PARCIAL: la sesión se cortó antes de terminar el barrido y de escribir esta entrada. Los cambios que ya estaban en el estado se recuperaron y se commitean el 22-11. Quedaron sin revisar las webs que no llegaron a recorrerse, que se cubren en la pasada del 22-11.
