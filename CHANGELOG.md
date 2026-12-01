@@ -1,5 +1,52 @@
 # Changelog — Tucson PHEV Watch
 
+## 2026-12-01
+
+El `last_seen` solo se ha actualizado en los anuncios con cambio de precio y en las altas nuevas. El resto de anuncios vistos hoy conservan su `last_seen` antiguo, como en pasadas anteriores.
+
+**10 anuncios nuevos (3 genuinos + 7 relists/espejos):**
+- **WG**: coches.net 71843560, Hyupersa Centro Valladolid (Hyundai oficial). **Tecno Sky 252 CV 4x2 2025, 21.169 km, 36.990 €** contado, garantía hasta 60 meses. GENUINO (sus km casi coinciden con AU/UU de Pontevedra, pero el concesionario, el precio y la tracción son distintos).
+- **WH**: milanuncios 628101400, Autiber Motor Burjassot (Valencia). **Maxx 2022, 66.457 km, 25.900 €** contado, garantía 24 meses. GENUINO.
+- **WI**: wallapop 1329798471, Sant Fost de Campsentelles (Barcelona). **PHEV 265 CV 4x4 2022, 85.000 km, 23.000 €**. Según el vendedor, revisiones en casa oficial y garantía oficial hasta 04/2027. GENUINO.
+- Relists/espejos en coches.net: **WJ** 72006131 (= HZ, Oarso km0 Klass), **WK** 72077368 (= familia FV, 77.816 km, 22.990 €), **WL** 72086388 y **WM** 71977136 (= UW Mowee, 7.043 km, 33.800 €), **WN** 72090636 (= RP/QD Zamora, a 29.500 €), **WO** 72107080 (= PU/RH, 212.000 km), **WP** 71966576 (= OL/EU HR Motor Asturias, a 23.490 €).
+
+**Cambios de precio (4):**
+- CC (coches.net, Las Palmas): 23.900 → **22.900**.
+- NO (coches.net, Badajoz): 33.898 → **33.500**.
+- NT (coches.net, Girona): 35.900 → **33.900**.
+- JA (coches.net, Gamboa): 17.490 → **17.990** (subida).
+
+**Desapariciones (3):**
+- **PB** (autohero): la ficha dice "ya no se encuentra disponible" y no aparece en el listado completo. Vendido.
+- **IL** (clicars): la ficha dice "ya no está disponible" y el filtro PHEV muestra 0 coches. Vendido tras la reserva. Su espejo MV en coches.net probablemente caerá también.
+- **LA** (OcasionPlus Maquinista): la ficha devuelve HTTP 410. Su espejo NH en coches.net probablemente caerá también.
+
+**Cross-posts detectados, no añadidos:**
+- wallapop 1329929560 (Jessica C., Madrid, 25.500 €, 51.000 km) = tercer relist de PF. La otra relist, 1323072381, baja a 25.900 €.
+- wallapop 1329950580 = QX (Valladolid, 88.854 km, 24.900 €).
+- wallapop 1328941258, 1328488766, 1325665247, 1324801236/7, 1313087350 y 1318058779, ya descartados en pasadas anteriores.
+- milanuncios 613120774 = HT (Flexicar Majadahonda).
+- milanuncios 625773376 = OC/VF (AutosMadrid Móstoles).
+- milanuncios 614846426 (CSV Terrassa) y 624220663 (Rubí), ya conocidos.
+- coches.net 72039974 = VP.
+
+**Sin cambios verificados en ficha:**
+- Flexicar TX: la tarjeta muestra 25.990/24.990, que es la oferta financiada. El contado sigue en 28.290 €.
+- Flexicar EE: el contado sigue en 23.490 €.
+- OcasionPlus LB: la tarjeta muestra 27.790, pero el contado sigue en 23.400 €.
+- OcasionPlus K: el contado sigue en 20.250 €.
+- coches.net GD: la tarjeta muestra 18.999 € y su cross-post en milanuncios (EA) dice que es el financiado. El contado sigue en 20.500 €.
+
+**Incidencias / cobertura:**
+- coches.net: se leyeron las páginas 1–4 de 7 (187 resultados declarados) sin anti-bot. Las páginas 5–7 no se revisaron.
+- Autohero: 4 PHEV en el listado completo (22 declarados, 21 visibles).
+- Flexicar: declara 28 anuncios y muestra 12 tarjetas, todos conocidos.
+- OcasionPlus: 3 PHEV en la pág. 1 (VT, VU, LB).
+- Clicars y Carplus: 0 PHEV.
+- Milanuncios: 4 vistas, unas 10 tarjetas de 188 declaradas.
+- Wallapop: lectura literal del ~62 % de la categoría; el resto solo resumido.
+- El push de los commits locales del 21-11 y 29-11 se completó al inicio de esta pasada.
+
 ## 2026-11-29
 
 Primera pasada tras 8 días sin ejecuciones (22–28/11 sin barrido). La pasada empezó el 29/11 y terminó el 30/11; lleva la fecha de inicio. El `last_seen` solo se ha actualizado en los anuncios con cambio de precio y en las altas nuevas. El resto de anuncios vistos hoy conservan su `last_seen` antiguo, porque re-sellarlos uno a uno con Edit no es viable.
