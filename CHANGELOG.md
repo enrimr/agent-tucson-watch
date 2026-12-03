@@ -1,5 +1,48 @@
 # Changelog — Tucson PHEV Watch
 
+## 2026-12-02
+
+La pasada empezó el 02/12 y terminó el 03/12 porque el equipo se suspendió a mitad; lleva la fecha de inicio. El `last_seen` solo se ha actualizado en las altas nuevas y en los anuncios con cambio de precio.
+
+**5 anuncios nuevos en coches.net (2 genuinos + 3 espejos):**
+- **WQ**: 72034242, AutosMadrid (San Sebastián de los Reyes). **Maxx Safe 4x4 2021, 64.678 km, 21.990 €** contado, garantía 1 año. GENUINO (ficha verificada).
+- **WR**: 72125339, Movento Motorprim Hyundai (Barcelona). **Style 4x4 2022, 107.700 km, 24.900 €** contado, certificado H Promise, publicado el 02/12. GENUINO (ficha verificada). Sus km son parecidos a los de TJ/UF (Écija, 107.555 km), pero el concesionario y la provincia son otros.
+- Espejos: **WS** 71782310 (= UV, Gamboa km0 Tecno Sky 4x4, 40.900 €), **WT** 71960659 (= familia Dimasu OT/QA/QU/TW, 89.000 km, 24.490 €), **WU** 71948321 (= SZ, Flexicar Esplugues, 68.276 km, 23.990 €).
+
+**Cambios de precio (3, Autohero, contado comprobado en el listado completo y en las fichas de QH y QI):**
+- QH: 24.699 → **24.099**.
+- PO: 27.199 → **26.699**.
+- QI: 23.699 → **23.199**.
+
+**Desapariciones:** ninguna confirmada.
+
+**Cross-posts detectados, no añadidos (milanuncios):**
+- 626392906 = LG/WB (Anoia Motor, 73.000 km, 22.950 €).
+- 603402324 = CC (AVANTCAR Las Palmas). Muestra 22.900 €, igual que la rebaja de CC del 01-12.
+- 576840045 = PJ (Autovivo Sant Boi, 11.100 km, 32.900 €).
+- 625987362 = HZ/WJ (Oarso km0 Klass).
+- 622701261 = AD (Flexicar Leganés).
+- 622683376 = SG/HO (HR Motor, 80.168 km).
+- 626246714 = UJ/VD (Expoauto Terrassa).
+- 626147787 = TQ/UT/VK (Gestican Alcorcón, 61.500 km). Pide **23.990 €** frente a los 24.990 € registrados: vigilar si la familia baja.
+- 626301841 (Torrejón, km0 2026, 12 km, 39.490 €) = probable familia N/EQ/IV.
+- Destacado sin ID (Hontoria, Segovia) = CU.
+- coches.net 72039974 = VP, como ya se anotó el 01-12.
+
+**Sin cambios:**
+- Flexicar: las tarjetas muestran la oferta financiada, y se mantiene el contado registrado.
+- OcasionPlus: VT, VU y LB siguen igual (en LB la tarjeta muestra 27.790/21.273 y el contado registrado es 23.400 €).
+- Autohero PC: sigue en 25.899 €.
+
+**Incidencias / cobertura:**
+- coches.net (191 declarados): se leyeron las páginas 1–3 y 5–6. Las páginas 4 y 7 dieron anti-bot.
+- Autohero: 22 coches, 4 PHEV, todos conocidos.
+- Flexicar: declara 28 anuncios y muestra 12 tarjetas, todos conocidos.
+- OcasionPlus: 3 PHEV en la página 1.
+- Clicars y Carplus: 0 PHEV.
+- Milanuncios: 5 vistas, unas 12 tarjetas de 190 declaradas.
+- **Wallapop: sin cobertura hoy.** El fetch de la categoría se cortó por un timeout de la API (suspensión del equipo).
+
 ## 2026-12-01
 
 El `last_seen` solo se ha actualizado en los anuncios con cambio de precio y en las altas nuevas. El resto de anuncios vistos hoy conservan su `last_seen` antiguo, como en pasadas anteriores.
