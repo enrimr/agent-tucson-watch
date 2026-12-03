@@ -1,5 +1,62 @@
 # Changelog — Tucson PHEV Watch
 
+## 2026-12-03
+
+Al empezar, la pasada del 02-12 estaba sin commitear. Se ha commiteado y subido (01bca0f) antes de empezar la de hoy. El `last_seen` solo se ha actualizado en las altas y en los anuncios con cambio de precio.
+
+**9 anuncios nuevos (5 genuinos + 4 espejos/relists):**
+- **WV** (autohero e489f436): **Style 4WD 2022, 71.120 km, 25.599 €** contado. Estado "Próximamente" (aún no se puede comprar). GENUINO (ficha verificada).
+- **WW** (coches.net 72099372, Gestican Las Palmas): **Style 4x4 2022, 73.500 km, 21.990 €** contado, garantía 1 año. GENUINO (ficha verificada). **Canarias**.
+- **WX** (coches.net 72099434): el mismo coche que WW publicado en Santa Cruz de Tenerife. Espejo provincial, **Canarias**.
+- **WY** (coches.net 72110914, MARMOCASION Murcia): **Tecno Sky 2026, demostración, 7.766 km, 37.990 €**, tracción delantera, garantía 5 años. GENUINO (ficha verificada).
+- **XC** (milanuncios 628276974, Autos Ortasa Galdakao): **Klass 2026, 10.000 km, 33.900 €** contado, coche de gerencia, garantía 60 meses. GENUINO: es otro coche distinto de TN/WD, que son un Maxx 2025 de 1.500 km.
+- **XD** (wallapop 1330787956, OHMOTOR Montequinto, Sevilla): **PHEV 4x4 2022, 23.500 €**, único propietario, garantía 12 meses. El campo de km dice **10.000 km**, una cifra dudosa para ese precio. GENUINO (ficha verificada).
+- Espejos y relists de concesionario:
+  - **WZ** (72099630): relist de AP/JF/NA/SS, AutosMadrid Aranjuez, 46.737 km, 24.990 €.
+  - **XA** (72065287): espejo de PO, Autohero Madrid, 26.699 €.
+  - **XB** (71758517): espejo de la familia FT/MA/VG, CSV Motor Sevilla, 64.200 km, 25.950 €.
+
+**Cambios de precio (7):**
+- CU (Segovia): 23.595 → **23.195**.
+- MX (espejo de HT, Flexicar Majadahonda): 24.690 → **23.490**.
+- TC (Madrid): 26.390 → **25.490**.
+- GF (km0 Tarragona): 33.990 → **33.490**.
+- GG (km0 Tarragona): 42.256 → **39.990**.
+- VP (wallapop Zaragoza): 35.500 → **34.900**. Su espejo coches.net 72039974 muestra el mismo precio.
+- ST (Leadercar Valencia): **sube** de 25.900 a **26.490** (ficha verificada).
+
+**Desapariciones:** ninguna confirmada.
+
+**Cross-posts detectados, no añadidos:**
+- Wallapop:
+  - 1330301388 y 1329929560: Jessica C., relists de PF. Ahora piden **25.500 €** con 51.000 km, frente a los 26.900 € registrados en PF.
+  - 1328941258 = TA (Almería, 95.000 km).
+  - 1329950580 = QX (Gabilondo Valladolid).
+  - 1328488766 = familia FV (Gestión Directa).
+  - 1313087350 = OU (Carpoint).
+  - 1318058779 = JY.
+- Milanuncios:
+  - 624402263 = familia QualiAuto T/U.
+  - 624714153 = PZ.
+  - 625037083 = Q/DU/KP.
+  - 624220663 = MB/GO.
+  - 627482364 (Merodigar, Klass 288 CV 1 km) = GK/UI. Pide 36.750 € frente a 36.350 €.
+  - 627481386 (Merodigar, Black Line 288 CV 1 km) = PG. Pide 37.950 € frente a 37.750 €.
+  - Destacado de Écija sin ID = TJ/UF.
+
+**Sin cambios:**
+- Flexicar: TX sigue con 28.290 € contado en la ficha (la tarjeta muestra la oferta financiada de 24.990 €). EE sigue igual (su tarjeta es engañosa).
+- OcasionPlus: VT, VU y LB sin cambios.
+
+**Incidencias / cobertura:**
+- coches.net (189 declarados): se leyeron las páginas 1–5. Las páginas 6 y 7 dieron anti-bot.
+- Autohero: 21 coches, 5 PHEV.
+- Flexicar: declara 28 y muestra 12 tarjetas, todas conocidas.
+- OcasionPlus: 3 PHEV.
+- Clicars y Carplus: 0 PHEV.
+- Wallapop: categoría leída en parte (80 de 174 tarjetas), 14 PHEV.
+- Milanuncios: 5 vistas, unas 10 tarjetas de 189 declaradas.
+
 ## 2026-12-02
 
 La pasada empezó el 02/12 y terminó el 03/12 porque el equipo se suspendió a mitad; lleva la fecha de inicio. El `last_seen` solo se ha actualizado en las altas nuevas y en los anuncios con cambio de precio.
